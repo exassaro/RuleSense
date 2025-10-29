@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Location App with Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+            margin-top: 20px;
+            border: 2px solid #555;
+            border-radius: 10px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #location {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        #rules {
+            margin-top: 20px;
+            font-size: 16px;
+            padding: 10px;
+        }
+        #search-bar {
+            width: 300px;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌍 Cool Location App (OpenStreetMap Version)</h1>
+    <button onclick="getLocation()">📍 Share My Location</button>
+
+    <p id="location"></p>
+
+    <!-- Search Bar -->
+    <input type="text" id="search-bar" placeholder="Search for a place..." onkeyup="searchPlace()" />
+
+    <div id="map"></div>
+
+    <div id="rules"></div>
+
+    <!-- Ask questions about rules -->
+    <div style="margin-top: 20px;">
+        <input type="text" id="question-input" placeholder="Ask about rules here..." style="width: 400px; padding: 10px;" />
+        <button onclick="askQuestion()">Ask</button>
+    </div>
+    <pre id="answer" style="margin-top: 10px; white-space: pre-wrap;"></pre>
+
+    <!-- Load Leaflet.js -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Load your own script AFTER Leaflet and page content -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

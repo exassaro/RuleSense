@@ -1,76 +1,92 @@
-state,city,offense,fine_first,fine_second,section,source,last_updated
-General,,,,,,General Fine List,2025-09-25
+state,city,offense,section,fine_first_raw,fine_second_raw,fine_first,fine_second,source,last_updated
 General,,"1 Failure to produce Driving Licence (DL)
-on demand by police officer in uniform",,,,General Fine List,2025-09-25
+on demand by police officer in uniform","s.130(1)
+/177",,,,,General Fine List,2025-10-29
 General,,"2 Driving-W/o DL/ DL expired/ DL not
-specific",,,,General Fine List,2025-09-25
-General,,3 Under age driver w/o DL,,,,General Fine List,2025-09-25
-General,,3A Offence Committed by Juvenile,,,,General Fine List,2025-09-25
+specific",s.3/181,,,,,General Fine List,2025-10-29
+General,,3 Under age driver w/o DL,"s.4/181/1
+99A",,,,,General Fine List,2025-10-29
+General,,3A Offence Committed by Juvenile,s. 199A,,,,,General Fine List,2025-10-29
 General,,"4 Allowing unauthorized person to drive
-veh.",,,,General Fine List,2025-09-25
-General,,5 Holding more than one DL,,,,General Fine List,2025-09-25
-General,,6 Learner driving w/o instructor with DL,,,,General Fine List,2025-09-25
-General,,7 Learner driving w/o displaying L Plates,,,,General Fine List,2025-09-25
+veh.",s.5/180,,,,,General Fine List,2025-10-29
+General,,5 Holding more than one DL,s.6/177,,,,,General Fine List,2025-10-29
+General,,6 Learner driving w/o instructor with DL,"r.3(1)(B)/
+s.177",,,,,General Fine List,2025-10-29
+General,,7 Learner driving w/o displaying L Plates,"r. 3(1)(C)/
+s.177",,,,,General Fine List,2025-10-29
 General,,"8 W/o/Expired Registration Certificate
-(Two Wheeler)",,,,General Fine List,2025-09-25
+(Two Wheeler)",s.39/192,,,,,General Fine List,2025-10-29
 General,,"8A W/o/Expired Registration Certificate
-(Other Vehicles)",,,,General Fine List,2025-09-25
-General,,9 Road Tax not paid,,,,General Fine List,2025-09-25
-General,,10 Plying transport vehicle w/o,Fitness,,,General Fine List,2025-09-25
-General,,11 Plying transp veh. w/o /expired Permit,,,,General Fine List,2025-09-25
-General,,11A Plying transp veh. out of route,,,,General Fine List,2025-09-25
+(Other Vehicles)",s.39/192,,,,,General Fine List,2025-10-29
+General,,9 Road Tax not paid,s.177,,,,,General Fine List,2025-10-29
+General,,10 Plying transport vehicle w/o,s.56/192,,,,,General Fine List,2025-10-29
+General,,11 Plying transp veh. w/o /expired Permit,"s.66/192
+A",,,,,General Fine List,2025-10-29
+General,,11A Plying transp veh. out of route,"s.66/192
+A",,,,,General Fine List,2025-10-29
 General,,"11B Trans veh. carrying>capacity on
-Permit",,,,General Fine List,2025-09-25
+Permit","s.66/192
+A/
+194(A)",,,,,General Fine List,2025-10-29
 General,,"11C Plying transport vehicle in
-contravention of other permit conditions",,,,General Fine List,2025-09-25
+contravention of other permit conditions","s.66/
+s.192A",,,,,General Fine List,2025-10-29
 General,,"11D Tractor-Trolley put to non-
-agricultural commercial use",,,,General Fine List,2025-09-25
+agricultural commercial use","r.2(b)(c)/s
+.66,
+s.192A",,,,,General Fine List,2025-10-29
 General,,"11E Carriage of EXCESS PASSENGERS
-than authorized in RC/Permit",,,,General Fine List,2025-09-25
+than authorized in RC/Permit",194A,,,,,General Fine List,2025-10-29
 General,,"11F Non Transport Vehicle being used as
-a commercial vehicle",,,,General Fine List,2025-09-25
-General,,12 W/o / Expired Third Party,,,Insurance,General Fine List,2025-09-25
+a commercial vehicle","s.66/
+s.192A",,,,,General Fine List,2025-10-29
+General,,12 W/o / Expired Third Party,s.146/196,,,,,General Fine List,2025-10-29
 General,,"13 Failure to report change of address
-within prescribed period",,,,General Fine List,2025-09-25
+within prescribed period","s.49(2)/17
+7",,,,,General Fine List,2025-10-29
 General,,"14 Failure to report fact of transfer of
-vehicle within prescribed period",,,,General Fine List,2025-09-25
-General,,16 Violating air pollution stds.,2000,5000,"r.115 (1)
+vehicle within prescribed period","s.50(3)/17
+7",,,,,General Fine List,2025-10-29
+General,,16 Violating air pollution stds.,"r.115 (1)
 & 116/
-s.190(2)",General Fine List,2025-09-25
+s.190(2)",2000,5000,2000,5000,General Fine List,2025-10-29
 General,,"17 Extend load-beyond the side /front/rear
-of body/ height beyond the limits",20000,20000,s.194(1A),General Fine List,2025-09-25
+of body/ height beyond the limits",s.194(1A),20000,20000,20000,20000,General Fine List,2025-10-29
 General,,"18 Non-Transport Vehicle Carrying
 Excess person then registered seating
-capacity",500,1000,s.177,General Fine List,2025-09-25
+capacity",s.177,500,1000,500,1000,General Fine List,2025-10-29
 General,,"19 TSR/Taxi driver not adopting shortest
 route for journey/refusing to complete
-journey",500,1000,"chd.r.
-90/s.177",General Fine List,2025-09-25
-General,,20 Refusal by TSR driver,50,50,"s.178 (3)
-(a)",General Fine List,2025-09-25
-General,,20A Refusal by Taxi driver,500,500,"s.178 (3)
-(b)",General Fine List,2025-09-25
-General,,21 TSR/Taxi charging w/o fare meter,500,1000,"chd.r.168/
-s.177",General Fine List,2025-09-25
+journey","chd.r.
+90/s.177",500,1000,500,1000,General Fine List,2025-10-29
+General,,20 Refusal by TSR driver,"s.178 (3)
+(a)",50,50,50,50,General Fine List,2025-10-29
+General,,20A Refusal by Taxi driver,"s.178 (3)
+(b)",500,500,500,500,General Fine List,2025-10-29
+General,,21 TSR/Taxi charging w/o fare meter,"chd.r.168/
+s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"22 Carrying person/ Travelling on Running
 Board/ Top of Bonnet / Outside the body
-of vehicle",500,1000,s.123/177,General Fine List,2025-09-25
+of vehicle",s.123/177,500,1000,500,1000,General Fine List,2025-10-29
 General,,"23 Obstruction of control of driver by
 passenger sitting/ standing/ placing
-anything in front.",500,1000,s.125/177,General Fine List,2025-09-25
+anything in front.",s.125/177,500,1000,500,1000,General Fine List,2025-10-29
 General,,"24 TSR/Taxi driver w/out wearing
-uniform & Name Plate",500,1000,"Chd.r.19(i
-v)/ s.177",General Fine List,2025-09-25
+uniform & Name Plate","Chd.r.19(i
+v)/ s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"25 Failure to provide side to Fire Service
 Vehicle/Ambulance or other Emergency
-Vehicle",10000,10000,s.194E,General Fine List,2025-09-25
+Vehicle",s.194E,10000,10000,10000,10000,General Fine List,2025-10-29
 General,,"26 Violation of Rules for Carriage of
-Goods of Dangerous or Hazardous Natures","Non.
+Goods of Dangerous or Hazardous Natures","chd.r.177(
+1)/s.190
+(3)","Non.
 Comp
 .","Non.
-Comp.","chd.r.177(
-1)/s.190
-(3)",General Fine List,2025-09-25
+Comp.","Non.
+Comp
+.","Non.
+Comp.",General Fine List,2025-10-29
 General,,"27 Dangerous driving
 Explanation-
 (a) Jumping a Red Light;
@@ -81,38 +97,37 @@ a manner contrary to law;
 traffic- Wrong Side Driving
 (e) Driving in any manner that falls far
 below what would be expected of a
-competent and careful driver and where it","Non.
+competent and careful driver and where it","s.184/
+188","Non.
 Comp
 .","Non.
-Comp.","s.184/
-188",General Fine List,2025-09-25
+Comp.","Non.
+Comp
+.","Non.
+Comp.",General Fine List,2025-10-29
+General,,Vehicle,,,,,,General Fine List,2025-10-29
 General,,"27A Dangerous driving –use of handheld
 communications devices while
-driving/using mobile phone while driving",2000,"10000
+driving/using mobile phone while driving","chd.r.193
+A/s.184/1
+88",2000,"10000
 (Withi
 n three
 years
 of
 previou
 s
-offence","chd.r.193
-A/s.184/1
-88",General Fine List,2025-09-25
+offence",2000,10000,General Fine List,2025-10-29
 General,,"28 Driving at faster/excessive speed then
 Speed Limits by 2-Wheeler/ LMV or
 Medium/Heavy Goods /passenger
-vehicle s.112/183/188",1000,1500,2-Wheeler,General Fine List,2025-09-25
-General,,,1000,2000,LMV,General Fine List,2025-09-25
-General,,,2000,4000,"Medium/
-Heavy-
-Goods/
-Passenge
-r Vehicle",General Fine List,2025-09-25
-General,,29 Drunken driving /abetment,"Non
+vehicle s.112/183/188",2-Wheeler,1000,1500,1000,1500,General Fine List,2025-10-29
+General,,29 Drunken driving /abetment,"s.185/
+188","Non
 Comp","Non.
-Comp.","s.185/
-188",General Fine List,2025-09-25
-General,,30 Driver mentally/ physically unfit,500,1000,s.186,General Fine List,2025-09-25
+Comp.",{'compoundable': False},"Non.
+Comp.",General Fine List,2025-10-29
+General,,30 Driver mentally/ physically unfit,s.186,500,1000,500,1000,General Fine List,2025-10-29
 General,,"31 WRONG STOPPING On road at
 Madhya Marg/ Dakshin Marg/Udyog Path
 ● On, or five meters before, a pedestrian
@@ -124,160 +139,167 @@ to obstruct these signs from the view of
 other road users.
 ● On a yellow box marked on road.
 ● Where prohibited by a mandatory “No
-Stopping” sign",500,1000,"MVDR.2
+Stopping” sign","MVDR.2
 2
 s.2(45),11
-9 /s.177",General Fine List,2025-09-25
+9 /s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"32 Disobeying Signal of police officer
-regulating traffic",500,1000,"r. 13,24
+regulating traffic","r. 13,24
 MVDR
-s.119/177",General Fine List,2025-09-25
+s.119/177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"33 Failure to stop veh. involved in accident
-on direction by SI or above in uniform",1000,1500,"s.132(1)(a
+on direction by SI or above in uniform","s.132(1)(a
 )/s.179
-(1)",General Fine List,2025-09-25
+(1)",1000,1500,1000,1500,General Fine List,2025-10-29
 General,,"34 Violation of mandatory road signs:
  Give way/No entry/ one-way entry/ no
 left turn /no right turn/ no overtaking
  Compulsory- left or right turn/ keep
-left/ ahead only",500,1000,"s.2(45),11
-9/177",General Fine List,2025-09-25
+left/ ahead only","s.2(45),11
+9/177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"35 Violation of road marking
  Yellow line/ solid white line/ double
 solid white or yellow line/ solid and
 broken line/ Straddling lane line/
 crossing solid lane line ( no lane
-changing zone)",500,1000,"s.2(45),11
+changing zone)","s.2(45),11
 9 /s.177
 MVDR.6
-MVDR.7",General Fine List,2025-09-25
+MVDR.7",500,1000,500,1000,General Fine List,2025-10-29
+General,,Medium/Heavy,,,,,,General Fine List,2025-10-29
 General,,"36 Violation of road marking/ Pedestrian
-(Zebra) crossing marking",500,1000,"MVDR.3
+(Zebra) crossing marking","MVDR.3
 9/ s.2(45),
-119/177",General Fine List,2025-09-25
+119/177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"37 Disobeying Police Orders/ Obstruct to
-discharge duty",1000,1500,s.179(1),General Fine List,2025-09-25
+discharge duty",s.179(1),1000,1500,1000,1500,General Fine List,2025-10-29
 General,,"37A Refusing Information/gives false
-information",1500,2000,s.179(2),General Fine List,2025-09-25
+information",s.179(2),1500,2000,1500,2000,General Fine List,2025-10-29
 General,,"38 Vehicle Without/not using side/rear
-view Mirror",500,1000,"r.8(1g)(3b
+view Mirror","r.8(1g)(3b
 ) r.15(4)
 MVDR/s.
-177",General Fine List,2025-09-25
+177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"39 Front & rear lights not switched on
 while driving from ½ hour after sunset till
 sunrise OR whenever there is insufficient
-light",500,1000,"r.105(1)/s
-.177",General Fine List,2025-09-25
-General,,40 Failing to lower Head-Light Beam,500,1000,"chd.r.182
-(1)/ s.177",General Fine List,2025-09-25
-General,,41 Racing And Trails Of Speed,5000,10000,S.189,General Fine List,2025-09-25
+light","r.105(1)/s
+.177",500,1000,500,1000,General Fine List,2025-10-29
+General,,40 Failing to lower Head-Light Beam,"chd.r.182
+(1)/ s.177",500,1000,500,1000,General Fine List,2025-10-29
+General,,41 Racing And Trails Of Speed,S.189,5000,10000,5000,10000,General Fine List,2025-10-29
 General,,"42 Dangerous U-Turn/ Where U-Turn
-Prohibited/ W/O Proper Signal/Precautions",500,1000,"MVDR.8/
+Prohibited/ W/O Proper Signal/Precautions","MVDR.8/
 s.2(45),11
-9 /s.177",General Fine List,2025-09-25
+9 /s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"43 Driving a Motor Vehicle during
 disqualified period or obtain driving
-license not being entitled",10000,10000,"s.23/
-182(1)",General Fine List,2025-09-25
+license not being entitled","s.23/
+182(1)",10000,10000,10000,10000,General Fine List,2025-10-29
 General,,"44 Failing to yield right-of-way at
 intersection / roundabout /pedestrian
-crossing/to vehicle going uphill","Non.
-Comp","Non.
-Comp.","MVDR.9,
+crossing/to vehicle going uphill","MVDR.9,
 10,21,27/
-s.177A",General Fine List,2025-09-25
+s.177A","Non.
+Comp","Non.
+Comp.","Non.
+Comp","Non.
+Comp.",General Fine List,2025-10-29
 General,,"45 VIOLATION OF LANE DRIVING
  Changing Lanes Without Signal/
 zigzag driving
  Crossing White/ Yellow Solid Line/
 Double Solid Line/ Straddling Lane
-Line",500,1000,"MVDR.6/
+Line","MVDR.6/
 s.2(45),11
 9,121/
-s.177",General Fine List,2025-09-25
+s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"46 Failure to make prescribed signal on
 prescribed occasions/ change course, turn
 left or right and before making any
-manoeuvre",500,1000,"r.11MVD
+manoeuvre","r.11MVD
 R/s.121
-/s.177",General Fine List,2025-09-25
+/s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"47 Violation of No Entry u/s 115 by
 Truck/ Tractor-Trolley/ Goods Vehicle/
-Inter-State Bus",20000,20000,"s.115/194
-(1)",General Fine List,2025-09-25
-General,,48 Failure to keep safe distance,"Non.
+Inter-State Bus","s.115/194
+(1)",20000,20000,20000,20000,General Fine List,2025-10-29
+General,,48 Failure to keep safe distance,"MVDR.1
+7/s.177A","Non.
 Comp","Non.
-Comp.","MVDR.1
-7/s.177A",General Fine List,2025-09-25
+Comp.","Non.
+Comp","Non.
+Comp.",General Fine List,2025-10-29
 General,,"49 Wrong parking causing danger/
 obstruction/undue inconvenience/ Parking
 where prohibited/on footpath/cycle
-track/main road/ road carrying fast traffic",500,1000,"MVDR.
+track/main road/ road carrying fast traffic","MVDR.
 22 /s.122/
-177",General Fine List,2025-09-25
-General,,50-Wrong Parking Removed By Towing,,"s.122/127
-/177",,General Fine List,2025-09-25
-General,,50A,,s.127,-Towing Charges For 4-Wheeler,General Fine List,2025-09-25
-General,,50B,,s.127,-Towing Charges For 2-Wheeler,General Fine List,2025-09-25
-General,,50C,,S.127,-Towing Charges For 3-Wheeler,General Fine List,2025-09-25
+177",500,1000,500,1000,General Fine List,2025-10-29
+General,,50-Wrong Parking Removed By Towing,,,"s.122/127
+/177",,"{'min': 122, 'max': 127}",General Fine List,2025-10-29
+General,,50A,-Towing Charges For 4-Wheeler,,s.127,,127,General Fine List,2025-10-29
+General,,50B,-Towing Charges For 2-Wheeler,,s.127,,127,General Fine List,2025-10-29
+General,,50C,-Towing Charges For 3-Wheeler,,S.127,,127,General Fine List,2025-10-29
 General,,"50D-Towing Charges For
-MGV/HGV/MPV/HPV",,s.127,-Towing Charges For,General Fine List,2025-09-25
+MGV/HGV/MPV/HPV",-Towing Charges For,,s.127,,127,General Fine List,2025-10-29
 General,,"51 Obstructing flow of traffic by failing to
-remove disabled vehicle",,s.201,,General Fine List,2025-09-25
+remove disabled vehicle",,,s.201,,201,General Fine List,2025-10-29
 General,,"52 Unattended Vehicle with engine
-running",,s.126/177,,General Fine List,2025-09-25
+running",,,s.126/177,,"{'min': 126, 'max': 177}",General Fine List,2025-10-29
 General,,"53 Driver MALE/FEMALE w/o Helmet
 or Turban / Helmet not fastened/ not of
-BIS Standards",,"s.129/194
-D",,General Fine List,2025-09-25
+BIS Standards",,,"s.129/194
+D",,"{'min': 129, 'max': 194}",General Fine List,2025-10-29
 General,,"53A Pillion Rider MALE/FEMALE w/o
-Helmet",,"s.129/194
-D",,General Fine List,2025-09-25
-General,,54 Triple Riding on 2-Wheeler,,"s.128(1)/1
-94C",,General Fine List,2025-09-25
+Helmet",,,"s.129/194
+D",,"{'min': 129, 'max': 194}",General Fine List,2025-10-29
+General,,54 Triple Riding on 2-Wheeler,,,"s.128(1)/1
+94C",,"{'min': 128, 'max': 1}",General Fine List,2025-10-29
 General,,"55 M/cycle w/o proper rear-wheel-guard/
 permanent hand grip/ footrest for the
-pillion rider",,"r.123/
-s.177",,General Fine List,2025-09-25
+pillion rider",,,"r.123/
+s.177",,"{'min': 123, 'max': 177}",General Fine List,2025-10-29
 General,,"56 Unauthorized use of red/blue beacon
-light",,"r.108/
-s.177",,General Fine List,2025-09-25
+light",,,"r.108/
+s.177",,"{'min': 108, 'max': 177}",General Fine List,2025-10-29
 General,,"57 Use of Black Film (any VLT %) any
 other material upon the safety glasses,
 wind-screen (front and rear) and side
-glasses.",,"r.100(2),
+glasses.",,,"r.100(2),
 r. 92,
-s.177",,General Fine List,2025-09-25
+s.177",,"{'min': 100, 'max': 2}",General Fine List,2025-10-29
 General,,"58 Unauthorized use of spot light/search
 light /dazzling light /unnecessary use of
-fog light",,"r.111/s.17
-7",,General Fine List,2025-09-25
-General,,59 Smoking while driving,,"chd.r.193
+fog light",,,"r.111/s.17
+7",,"{'min': 111, 'max': 17}",General Fine List,2025-10-29
+General,,59 Smoking while driving,,,"chd.r.193
 B/Chd.r.1
-9(ii) /",,General Fine List,2025-09-25
-General,,60 Blowing pressure/multi-toned horn,2000,5000,"MVDR.2
+9(ii) /",,"{'min': 193, 'max': 1}",General Fine List,2025-10-29
+General,,60 Blowing pressure/multi-toned horn,"MVDR.2
 3/r.119/
-s.190(2)",General Fine List,2025-09-25
-General,,61 Blowing horn needlessly/continuously,1000,2000,"MVDR.2
+s.190(2)",2000,5000,2000,5000,General Fine List,2025-10-29
+General,,61 Blowing horn needlessly/continuously,"MVDR.2
 3/s.194F(
-a)(i)",General Fine List,2025-09-25
-General,,62 Sounding the horn in silence zone,1000,2000,"MVDR.2
+a)(i)",1000,2000,1000,2000,General Fine List,2025-10-29
+General,,62 Sounding the horn in silence zone,"MVDR.2
 3/s.194F
-(a)(ii)",General Fine List,2025-09-25
+(a)(ii)",1000,2000,1000,2000,General Fine List,2025-10-29
 General,,"63 Silencer non-functional/ veh. creating
-undue noise",1000,2000,"MVDR.2
+undue noise","MVDR.2
 3/r.120/
-s.194F(b)",General Fine List,2025-09-25
+s.194F(b)",1000,2000,1000,2000,General Fine List,2025-10-29
 General,,"63A Modified Silencer of M.Cycle/Bullet
-Patakha",1000,2000,"MVDR.2
+Patakha","MVDR.2
 3/r.120/
-s.194F(b)",General Fine List,2025-09-25
-General,,63B Playing music at high pitch,"Non.
-Comp","Non.
-Comp.","MVDR.5(
+s.194F(b)",1000,2000,1000,2000,General Fine List,2025-10-29
+General,,63B Playing music at high pitch,"MVDR.5(
 10)/s.177
-A",General Fine List,2025-09-25
+A","Non.
+Comp","Non.
+Comp.","Non.
+Comp","Non.
+Comp.",General Fine List,2025-10-29
 General,,"64 Failure to keep mandatory accessories:
  Spare headlamp bulbs/fuses & spare
 wheel (not mandatory for m/cycle)
@@ -285,63 +307,779 @@ wheel (not mandatory for m/cycle)
  Red reflecting triangles (not mandatory
 for two & 3-wheelers)
  Chock blocks for all 4-wheelers with
-GVW> 4 tonnes",500,1000,"r.138(4)/s
-.177",General Fine List,2025-09-25
+GVW> 4 tonnes","r.138(4)/s
+.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"65 Public Service Vehicle w/o Fire
-Extinguisher",500,1000,"chd.r.159/
-s.177",General Fine List,2025-09-25
-General,,66 Driver w/out wearing Seat Belt,1000,1000,"r.138(3)/s
-.194B",General Fine List,2025-09-25
+Extinguisher","chd.r.159/
+s.177",500,1000,500,1000,General Fine List,2025-10-29
+General,,66 Driver w/out wearing Seat Belt,"r.138(3)/s
+.194B",1000,1000,1000,1000,General Fine List,2025-10-29
 General,,"66A Child below 14 Yrs not Secured by
-safety Belt/Child Restraint System",1000,1000,s.194B,General Fine List,2025-09-25
-General,,66B Passenger w/out wearing Seat Belt,1000,1000,"r.138(3)/s
-.194B",General Fine List,2025-09-25
-General,,67 W/o prescribed reflex reflectors,2000,5000,"r.104/104
+safety Belt/Child Restraint System",s.194B,1000,1000,1000,1000,General Fine List,2025-10-29
+General,,66B Passenger w/out wearing Seat Belt,"r.138(3)/s
+.194B",1000,1000,1000,1000,General Fine List,2025-10-29
+General,,67 W/o prescribed reflex reflectors,"r.104/104
 A/s.190(2
-)",General Fine List,2025-09-25
+)",2000,5000,2000,5000,General Fine List,2025-10-29
 General,,"68 Number Plate not according to Pattern/
-W/o Number Plate (2-Wheeler)",3000,5000,"r.50/s.39/
-192",General Fine List,2025-09-25
-General,,69 No. Plate not legible/obscured,500,1000,"MVDR.3
+W/o Number Plate (2-Wheeler)","r.50/s.39/
+192",3000,5000,3000,5000,General Fine List,2025-10-29
+General,,69 No. Plate not legible/obscured,"MVDR.3
 6r.50.r.77
-/s.177",General Fine List,2025-09-25
+/s.177",500,1000,500,1000,General Fine List,2025-10-29
 General,,"70 Unauthorized post-registration
 alteration of vehicle engine/ basic
-structure","Non-
+structure","s.52/182
+A(4)","Non-
 comp.","Non-
-comp.","s.52/182
-A(4)",General Fine List,2025-09-25
+comp.","Non-
+comp.","Non-
+comp.",General Fine List,2025-10-29
 General,,"71 Using defective veh. dangerous for
 others- Head Light/Tail Light/Parking
 Light /Indicator Light /Brake Light Non-
-Functional/Unlit load projection etc",2000,5000,s.190 (2),General Fine List,2025-09-25
+Functional/Unlit load projection etc",s.190 (2),2000,5000,2000,5000,General Fine List,2025-10-29
 General,,"72 Towing for reason other than delivery/
-repair at workshop of disabled veh.","Non.
+repair at workshop of disabled veh.","MVDR.3
+0/s.177A","Non.
 Comp","Non.
-Comp.","MVDR.3
-0/s.177A",General Fine List,2025-09-25
-General,,73 Improper towing of vehicles,"Non.
+Comp.","Non.
 Comp","Non.
-Comp.","MVDR.3
-0/s.177A",General Fine List,2025-09-25
+Comp.",General Fine List,2025-10-29
+General,,73 Improper towing of vehicles,"MVDR.3
+0/s.177A","Non.
+Comp","Non.
+Comp.","Non.
+Comp","Non.
+Comp.",General Fine List,2025-10-29
 General,,"74 School Bus violating directions of
-Hon’ble High Court in CWP No. 7639/95",,,,General Fine List,2025-09-25
+Hon’ble High Court in CWP No. 7639/95",,,,,,General Fine List,2025-10-29
 General,," Bus not of prescribed colour (Yellow)
-/Name of school not written as prescribed",500,1000,s.177,General Fine List,2025-09-25
+/Name of school not written as prescribed",s.177,500,1000,500,1000,General Fine List,2025-10-29
 General,," Carrying>capacity (1.5X regd. seating
-capacity)",500,1000,s.177,General Fine List,2025-09-25
-General,, Driver w/o proper uniform & name plate,500,1000,s.177,General Fine List,2025-09-25
+capacity)",s.177,500,1000,500,1000,General Fine List,2025-10-29
+General,, Driver w/o proper uniform & name plate,s.177,500,1000,500,1000,General Fine List,2025-10-29
 General,," Driver w/o 5 yrs experience/ Challaned
 more than 3Times during 5 yrs of
 experience/ Challaned u/s 279/337/338/
-304A IPC",500,1000,s.177,General Fine List,2025-09-25
+304A IPC",s.177,500,1000,500,1000,General Fine List,2025-10-29
 General,," w/o Attendant in proper uniform& name
-plate",500,1000,s.177,General Fine List,2025-09-25
-General,, Crossing 50 Kmph speed limit,2000,4000,s.183,General Fine List,2025-09-25
-General,, Stopping at undesignated stoppage,500,1000,s.177,General Fine List,2025-09-25
-General,, w/o Route/Time Table Board,500,1000,s.177,General Fine List,2025-09-25
+plate",s.177,500,1000,500,1000,General Fine List,2025-10-29
+General,, Crossing 50 Kmph speed limit,s.183,2000,4000,2000,4000,General Fine List,2025-10-29
+General,, Stopping at undesignated stoppage,s.177,500,1000,500,1000,General Fine List,2025-10-29
+General,, w/o Route/Time Table Board,s.177,500,1000,500,1000,General Fine List,2025-10-29
 General,,"75 Offence committed by Enforcing
 Authority -liable for twice the penalty of
-offence","Non.
+offence",s.210B,"Non.
 Comp","Non.
-Comp.",s.210B,General Fine List,2025-09-25
+Comp.","Non.
+Comp","Non.
+Comp.",General Fine List,2025-10-29
+Delhi,,Driving without licence,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Driving without licence,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Driving without licence,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Driving without licence,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without
+insurance",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without
+insurance",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without
+insurance",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without
+insurance",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Delhi,,Certificate),,,,,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Certificate),,,,,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Certificate),,,,,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Certificate),,,,,,BankBazaar (Captured),2025-10-29
+Delhi,,RC violation,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,RC violation,,"up to Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,RC violation,,"up to
+Rs.2,500",,2500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,RC violation,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving under the
+influence/Drunken
+Driving",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving under the
+influence/Drunken
+Driving",,"Rs.10,000
+(and/or
+imprisonment
+for up to six
+months)",,10000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving under the
+influence/Drunken
+Driving",,"Rs.10,000
+(and/or
+imprisonment
+for up to six
+months)",,10000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving under the
+influence/Drunken
+Driving",,"Rs.10,000
+(and/or
+imprisonment
+for up to six
+months)",,10000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving
+Dangerously",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving
+Dangerously",,"Rs.5,000 on first
+offence (non-
+compoundable
+second time
+onwards)",,5000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving
+Dangerously",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving
+Dangerously",,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving against the
+authorized flow of
+traffic/Wrong side
+driving",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving against the
+authorized flow of
+traffic/Wrong side
+driving",,"Rs.500 to
+Rs.1,000",,"{'min': 500, 'max': 1000}",,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving against the
+authorized flow of
+traffic/Wrong side
+driving",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving against the
+authorized flow of
+traffic/Wrong side
+driving",,"Rs.500 to
+Rs.1,000",,"{'min': 500, 'max': 1000}",,BankBazaar (Captured),2025-10-29
+Delhi,,"Wrong Passing or
+Overtaking other
+Vehicles",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Wrong Passing or
+Overtaking other
+Vehicles",,"Rs.500 to
+Rs.1,000",,"{'min': 500, 'max': 1000}",,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Wrong Passing or
+Overtaking other
+Vehicles",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Wrong Passing or
+Overtaking other
+Vehicles",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without
+Helmet
+(Rider/Pillion Rider)",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without
+Helmet
+(Rider/Pillion Rider)",,"Rs.500, plus
+disqualification
+for holding of
+driving licence
+for three
+months",,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without
+Helmet
+(Rider/Pillion Rider)",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without
+Helmet
+(Rider/Pillion Rider)",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Disobeying police
+order or directions",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Disobeying police
+order or directions",,Rs.750,,750,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Disobeying police
+order or directions",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Disobeying police
+order or directions",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Helmet without
+strap or strap not
+tied",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Helmet without
+strap or strap not
+tied",,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Helmet without
+strap or strap not
+tied",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Helmet without
+strap or strap not
+tied",,"up to Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Defective helmet
+(not confirming
+BIS)",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Defective helmet
+(not confirming
+BIS)",,"Rs.500, plus
+disqualification
+for holding of
+driving licence
+for three
+months",,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Defective helmet
+(not confirming
+BIS)",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Defective helmet
+(not confirming
+BIS)",,"up to Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without
+horn",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without
+horn",,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without
+horn",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without
+horn",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Not giving way to
+an emergency
+vehicle",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Not giving way to
+an emergency
+vehicle",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Not giving way to
+an emergency
+vehicle",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Not giving way to
+an emergency
+vehicle",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving in NMV
+lanes/No
+entry/One-way
+roads",,"Rs.20,000",,20000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving in NMV
+lanes/No
+entry/One-way
+roads",,Rs.200,,200,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving in NMV
+lanes/No
+entry/One-way
+roads",,"Rs.2000 to
+Rs.5000",,"{'min': 2000, 'max': 5000}",,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving in NMV
+lanes/No
+entry/One-way
+roads",,"Rs.2000 to
+Rs.5000",,"{'min': 2000, 'max': 5000}",,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving/Parking on
+Footpath/Cycle
+Track",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving/Parking on
+Footpath/Cycle
+Track",,"up to Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving/Parking on
+Footpath/Cycle
+Track",,"Rs.300 to
+Rs.600",,"{'min': 300, 'max': 600}",,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving/Parking on
+Footpath/Cycle
+Track",,up to Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Delhi,,"Violation of Stop
+Line",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Violation of Stop
+Line",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Violation of Stop
+Line",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Violation of Stop
+Line",,"Rs.300 to
+Rs.600",,"{'min': 300, 'max': 600}",,BankBazaar (Captured),2025-10-29
+Delhi,,"Violation of Stop
+Sign",,"Challan in court
+(amount subject to
+court discretion)",,"Challan in court
+(amount subject to
+court discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Violation of Stop
+Sign",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Violation of Stop
+Sign",,Rs.1000,,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Violation of Stop
+Sign",,"Rs.300 to
+Rs.600",,"{'min': 300, 'max': 600}",,BankBazaar (Captured),2025-10-29
+Delhi,,"Violation of
+Mandatory Signs
+(One Way, No Right
+Turn)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Violation of
+Mandatory Signs
+(One Way, No Right
+Turn)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Violation of
+Mandatory Signs
+(One Way, No Right
+Turn)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Violation of
+Mandatory Signs
+(One Way, No Right
+Turn)",,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,"Violation of Yellow
+Line",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Violation of Yellow
+Line",,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Violation of Yellow
+Line",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Violation of Yellow
+Line",,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,"Jumping red
+light/signal
+violation",,"Challan in court
+(amount subject to
+court discretion)",,"Challan in court
+(amount subject to
+court discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Jumping red
+light/signal
+violation",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Jumping red
+light/signal
+violation",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Jumping red
+light/signal
+violation",,"up to
+Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Disobey of
+lawful direction",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Disobey of
+lawful direction",,Rs.750,,750,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Disobey of
+lawful direction",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Disobey of
+lawful direction",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without
+indicator",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without
+indicator",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without
+indicator",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without
+indicator",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Delhi,,"Use of coloured/dazzling
+light on the vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Use of coloured/dazzling
+light on the vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Use of coloured/dazzling
+light on the vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Use of coloured/dazzling
+light on the vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Using high beam when
+not required",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Using high beam when
+not required",,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Using high beam when
+not required",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Using high beam when
+not required",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,Without parking light,,-,,-,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Without parking light,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Without parking light,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Without parking light,,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without light after
+sunset",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without light after
+sunset",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without light after
+sunset",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without light after
+sunset",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Using horn in no
+honking or Silence
+zone",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Using horn in no
+honking or Silence
+zone",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Using horn in no
+honking or Silence
+zone",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Using horn in no
+honking or Silence
+zone",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Unauthorized use of
+siren",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Unauthorized use of
+siren",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Unauthorized use of
+siren",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Unauthorized use of
+siren",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Blowing of pressure
+horn or Multi-tone
+horn",,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Blowing of pressure
+horn or Multi-tone
+horn",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Blowing of pressure
+horn or Multi-tone
+horn",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Blowing of pressure
+horn or Multi-tone
+horn",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Delhi,,Driving without horn,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Driving without horn,,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Driving without horn,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Driving without horn,,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Driving without PUCC
+(Pollution Under Control
+Certificate)",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Driving without PUCC
+(Pollution Under Control
+Certificate)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Driving without PUCC
+(Pollution Under Control
+Certificate)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Driving without PUCC
+(Pollution Under Control
+Certificate)",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+Delhi,,Without Silencer,,-,,-,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Without Silencer,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Without Silencer,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Without Silencer,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,Without Fitness Certificate,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Without Fitness Certificate,,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Without Fitness Certificate,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Without Fitness Certificate,,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Excess smoke from
+vehicles/alterations that
+release exhaust gases
+other than through
+silencer",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Excess smoke from
+vehicles/alterations that
+release exhaust gases
+other than through
+silencer",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Excess smoke from
+vehicles/alterations that
+release exhaust gases
+other than through
+silencer",,"Rs.10,000",,10000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Excess smoke from
+vehicles/alterations that
+release exhaust gases
+other than through
+silencer",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,(more than 15/10 years),,"subject to
+court
+discretion)",,"subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,(more than 15/10 years),,,,,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,(more than 15/10 years),,,,,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,(more than 15/10 years),,,,,,BankBazaar (Captured),2025-10-29
+Delhi,,"Loud music played in
+vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Loud music played in
+vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Loud music played in
+vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Loud music played in
+vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,Smoking in the Vehicles,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Smoking in the Vehicles,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Smoking in the Vehicles,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Smoking in the Vehicles,,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Improper or Obstructive
+Parking or Parking in No
+Parking zone",,Rs.500*,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Improper or Obstructive
+Parking or Parking in No
+Parking zone",,"Up to Rs.4,000",,4000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Improper or Obstructive
+Parking or Parking in No
+Parking zone",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Improper or Obstructive
+Parking or Parking in No
+Parking zone",,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,Not using seat belt,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Not using seat belt,,Rs.200,,200,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Not using seat belt,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Not using seat belt,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Obstructive Driving (Extra
+Passenger on Driver Seat)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Obstructive Driving (Extra
+Passenger on Driver Seat)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Obstructive Driving (Extra
+Passenger on Driver Seat)",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Obstructive Driving (Extra
+Passenger on Driver Seat)",,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,Triple riding on two-wheeler,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Triple riding on two-wheeler,,"Rs.1,000 plus
+disqualification
+for holding of
+driving licence
+for 3 months",,"{'min': 1000, 'max': 3}",,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Triple riding on two-wheeler,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Triple riding on two-wheeler,,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Offences related to juvenile or
+underage driving",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,"Challan in
+court
+(amount
+subject to
+court
+discretion)",,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Offences related to juvenile or
+underage driving",,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Offences related to juvenile or
+underage driving",,"up to
+Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Offences related to juvenile or
+underage driving",,"up to
+Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Delhi,,Tinted glass/Black film,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Tinted glass/Black film,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Tinted glass/Black film,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Tinted glass/Black film,,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,TV/video set on dashboard,,-,,-,,BankBazaar (Captured),2025-10-29
+Maharashtra,,TV/video set on dashboard,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,TV/video set on dashboard,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,TV/video set on dashboard,,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Use of Hand-held
+communication devices while
+driving",,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Use of Hand-held
+communication devices while
+driving",,"Rs.1,000 on
+first offence
+(Rs.10,000 on
+second
+offence if
+repeated
+within three
+years of first
+offence)",,"{'min': 1000, 'max': 10000}",,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Use of Hand-held
+communication devices while
+driving",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Use of Hand-held
+communication devices while
+driving",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,Driving without a wiper,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,Driving without a wiper,,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,Driving without a wiper,,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,Driving without a wiper,,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"In case of defective, fancy, not
+displaying number plate, or
+Illegal number plate",,"Rs.5,000",,5000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"In case of defective, fancy, not
+displaying number plate, or
+Illegal number plate",,"up to Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"In case of defective, fancy, not
+displaying number plate, or
+Illegal number plate",,"Rs.1,500",,1500,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"In case of defective, fancy, not
+displaying number plate, or
+Illegal number plate",,Rs.100,,100,,BankBazaar (Captured),2025-10-29
+Delhi,,"Rear view mirror turned
+inwards/without side
+mirror/without mudguard",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Rear view mirror turned
+inwards/without side
+mirror/without mudguard",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Rear view mirror turned
+inwards/without side
+mirror/without mudguard",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Rear view mirror turned
+inwards/without side
+mirror/without mudguard",,-,,-,,BankBazaar (Captured),2025-10-29
+Delhi,,"Misbehavior with Police
+Officer/Refusal or giving false
+information",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Misbehavior with Police
+Officer/Refusal or giving false
+information",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Misbehavior with Police
+Officer/Refusal or giving false
+information",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Misbehavior with Police
+Officer/Refusal or giving false
+information",,"Rs.2,000",,2000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Manufacturing/Importing/Selling
+parts and components that are
+in contravention to rules and
+standards/unauthorised
+modification of the vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Manufacturing/Importing/Selling
+parts and components that are
+in contravention to rules and
+standards/unauthorised
+modification of the vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Manufacturing/Importing/Selling
+parts and components that are
+in contravention to rules and
+standards/unauthorised
+modification of the vehicle",,"Rs.1 lakh
+per vehicle
+or
+component,
+whichever
+is
+applicable",,1,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Manufacturing/Importing/Selling
+parts and components that are
+in contravention to rules and
+standards/unauthorised
+modification of the vehicle",,"Rs.1,000",,1000,,BankBazaar (Captured),2025-10-29
+Delhi,,"Advertisements or using
+word/figure/drawing/sticker on
+vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+Maharashtra,,"Advertisements or using
+word/figure/drawing/sticker on
+vehicle",,Rs.500,,500,,BankBazaar (Captured),2025-10-29
+"Tamil
+Nadu",,"Advertisements or using
+word/figure/drawing/sticker on
+vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
+"Uttar
+Pradesh",,"Advertisements or using
+word/figure/drawing/sticker on
+vehicle",,-,,-,,BankBazaar (Captured),2025-10-29
